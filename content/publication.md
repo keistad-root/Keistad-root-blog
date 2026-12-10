@@ -10,6 +10,8 @@ description = "Thesis, papers, and internal meeting records."
 
 ## Paper
 
+- [Sensor operating point calibration and monitoring of the ALICE Inner Tracking System during LHC Run 3]()
+
 - [Characterization of analogue Monolithic Active Pixel Sensor test structures implemented in a 65 nm CMOS imaging process](https://www.sciencedirect.com/science/article/pii/S0168900224008222?via%3Dihub)
   - 부산대학교에 배분된 아날로그 픽셀 센서(APTS)의 특성을 측정함
   - 전세계 연구기관에서 측정한 APTS 데이터의 균일성을 확인함

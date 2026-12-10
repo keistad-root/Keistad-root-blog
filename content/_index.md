@@ -34,6 +34,11 @@ title = "Vacuum chamber"
 summary = "Hardware and setup work related to vacuum chamber operation and testing."
 url = "/projects/vacuum/"
 
+[[topics]]
+title = "Et Cetera"
+summary = "Et Cetera"
+url = "/projects/etc/"
+
 [[profile]]
 label = "Name"
 value = "Yongjun Choi"
