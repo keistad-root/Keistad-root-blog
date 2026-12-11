@@ -51,7 +51,7 @@
 				{{ end }}
 
 				<h1 class="page-title">{{ .Title }}</h1>
-				<div class="content-body">
+				<div class="content-body{{ with .Params.bodyClass }} {{ . }}{{ end }}">
 					{{ .Content }}
 				</div>
 			</div>

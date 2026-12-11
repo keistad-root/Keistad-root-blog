@@ -207,6 +207,34 @@
 				height: auto;
 			}
 
+			/* publication.md 전용 표 스타일 (front matter: bodyClass = "publication") */
+			.publication table {
+				width: 80%;
+				table-layout: fixed;
+				font-size: 0.9rem;
+				margin-bottom: 1.5rem;
+				border-collapse: collapse;
+			}
+
+			.publication th,
+			.publication td {
+				padding: 0.4rem 0.6rem;
+				border: 1px solid #6c757d;
+			}
+
+			.publication th {
+				background: #f8f9fa;
+			}
+
+			/* 열 너비: 날짜 20%, 제목 40%, 주소 40% */
+			.publication th:nth-child(1) { width: 20%; }
+			.publication th:nth-child(2) { width: 40%; }
+			.publication th:nth-child(3) { width: 40%; }
+
+			.publication td {
+				overflow-wrap: anywhere;
+			}
+
 			.toc-card {
 				margin-bottom: 1.5rem;
 			}
