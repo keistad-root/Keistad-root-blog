@@ -11,16 +11,22 @@ bodyClass = "publication"
 
 ## Paper
 
-- [Sensor operating point calibration and monitoring of the ALICE Inner Tracking System during LHC Run 3]()
-
-- [Characterization of analogue Monolithic Active Pixel Sensor test structures implemented in a 65 nm CMOS imaging process](https://www.sciencedirect.com/science/article/pii/S0168900224008222?via%3Dihub)
-  - 부산대학교에 배분된 아날로그 픽셀 센서(APTS)의 특성을 측정함
-  - 전세계 연구기관에서 측정한 APTS 데이터의 균일성을 확인함
-  - 프록시미티 보드와 캐리어 보드 간의 균일성을 확인함
+### First Author
 - [Study on the cluster size in silicon monolithic active pixel sensors with low energy α-particles](https://www.npsm-kps.org/journal/view.html?uid=8046)
   - Am-241 방사선원을 이용하여 ALPIDE에 남긴 α 입자 클러스터 크기를 연구함
   - ALPIDE에서 발생할 수 있는 클러스터 크기의 상한을 확인함
   - 에피텍시얼 층 도핑 농도와 공핍 영역으로 클러스터 크기 상한을 설명함
+
+### Co-Author
+- [Characterization of analogue Monolithic Active Pixel Sensor test structures implemented in a 65 nm CMOS imaging process](https://www.sciencedirect.com/science/article/pii/S0168900224008222?via%3Dihub)
+  - 부산대학교에 배분된 아날로그 픽셀 센서(APTS)의 특성을 측정함
+  - 전세계 연구기관에서 측정한 APTS 데이터의 균일성을 확인함
+  - 프록시미티 보드와 캐리어 보드 간의 균일성을 확인함
+  
+- [Sensor operating point calibration and monitoring of the ALICE Inner Tracking System during LHC Run 3](https://www.sciencedirect.com/science/article/pii/S016890022600080X)
+
+
+
 
 ## Internal Meeting
 
