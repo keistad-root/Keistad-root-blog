@@ -5,6 +5,13 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<title>APTS uniformity | Blog for Yongjun Choi</title>
 		<meta name="description" content="Project notes for APTS uniformity.">
+		<meta property="og:type" content="article">
+		<meta property="og:site_name" content="Blog for Yongjun Choi">
+		<meta property="og:title" content="APTS uniformity">
+		<meta property="og:description" content="Project notes for APTS uniformity.">
+		<meta property="og:url" content="http://localhost:1313/projects/apts/">
+		<meta property="og:image" content="http://localhost:1313/images/og-default.png">
+		<meta name="twitter:card" content="summary_large_image">
 		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
 		<style>
 			* {
@@ -207,6 +214,51 @@
 				height: auto;
 			}
 
+			 
+			.publication table, .presentation table {
+				width: 80%;
+				table-layout: fixed;
+				font-size: 0.9rem;
+				margin-bottom: 1.5rem;
+				border-collapse: collapse;
+			}
+
+			.publication th, .presentation th,
+			.publication td, .presentation td {
+				padding: 0.4rem 0.6rem;
+				border: 1px solid #6c757d;
+			}
+
+			.publication th, .presentation th {
+				background: #f8f9fa;
+			}
+
+			 
+			.publication th:nth-child(1), .presentation th:nth-child(1) { width: 20%; }
+			.publication th:nth-child(2), .presentation th:nth-child(2) { width: 70%; }
+			.publication th:nth-child(3), .presentation th:nth-child(3) { width: 10%; }
+
+			.publication td, .presentation td {
+				overflow-wrap: anywhere;
+			}
+
+			 
+			 
+			.presentation #oral-presentation + table,
+			.presentation #poster-presentation + table { width: 100%; }
+			.presentation #oral-presentation + table th:nth-child(1),
+			.presentation #poster-presentation + table th:nth-child(1) { width: 14%; }
+			.presentation #oral-presentation + table th:nth-child(2),
+			.presentation #poster-presentation + table th:nth-child(2) { width: 49%; }
+			.presentation #oral-presentation + table th:nth-child(3),
+			.presentation #poster-presentation + table th:nth-child(3) { width: 10%; }
+			.presentation #oral-presentation + table th:nth-child(4),
+			.presentation #poster-presentation + table th:nth-child(4) { width: 10%; }
+			.presentation #oral-presentation + table th:nth-child(5),
+			.presentation #poster-presentation + table th:nth-child(5) { width: 10%; }
+			.presentation #oral-presentation + table th:nth-child(6),
+			.presentation #poster-presentation + table th:nth-child(6) { width: 7%; }
+
 			.toc-card {
 				margin-bottom: 1.5rem;
 			}
@@ -334,6 +386,7 @@
 				<li class="nav-item"><a class="nav-link" href="/">HOME</a></li>
 				<li class="nav-item"><a class="nav-link" href="/hobby/">HOBBY</a></li>
 				<li class="nav-item"><a class="nav-link" href="/publication/">PUBLICATION</a></li>
+				<li class="nav-item"><a class="nav-link" href="/presentation/">PRESENTATION</a></li>
 			</ul>
 		</div>
 	</nav>
@@ -344,7 +397,7 @@
 				<div class="card profile-card">
 					<div class="card-body text-center">
 						<p class="card-text d-none d-sm-block">
-							<a href="/"><img class="profile-image rounded-circle" src="https://keistad-root.github.io/theme/img/photo.JPG" alt="Yongjun Choi"></a>
+							<a href="/"><img class="profile-image rounded-circle" src="/images/profile.jpg" alt="Yongjun Choi"></a>
 						</p>
 						<h4 class="card-title d-none d-sm-block">Yongjun Choi</h4>
 						<p class="card-text mb-1">
@@ -360,7 +413,7 @@
 			<div class="col-md-12 col-lg-8 col-xl-9 pb-4 content">
 				<div class="card mobile-profile d-lg-none">
 					<div class="card-body text-center">
-						<img class="profile-image rounded-circle" src="https://keistad-root.github.io/theme/img/photo.JPG" alt="Yongjun Choi">
+						<img class="profile-image rounded-circle" src="/images/profile.jpg" alt="Yongjun Choi">
 						<h4 class="card-title mb-2">Yongjun Choi</h4>
 						<p class="card-text mb-1"><a href="https://github.com/keistad-root">Github Keistad-root</a></p>
 						<p class="card-text mb-0"><a href="https://www.google.com/maps/place/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD&#43;%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C/@35.189234,128.8688547,11z/data=!3m1!4b1!4m6!3m5!1s0x3568eb6de823cd35:0x35d8cb74247108a7!8m2!3d35.2100142!4d129.0688702!16zL20vMGh2N2w?entry=ttu">Busan</a></p>

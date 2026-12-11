@@ -219,8 +219,8 @@
 				height: auto;
 			}
 
-			/* publication.md 전용 표 스타일 (front matter: bodyClass = "publication") */
-			.publication table {
+			/* publication.md, presentation.md 표 스타일 (front matter: bodyClass = "publication" / "presentation") */
+			.publication table, .presentation table {
 				width: 80%;
 				table-layout: fixed;
 				font-size: 0.9rem;
@@ -228,24 +228,41 @@
 				border-collapse: collapse;
 			}
 
-			.publication th,
-			.publication td {
+			.publication th, .presentation th,
+			.publication td, .presentation td {
 				padding: 0.4rem 0.6rem;
 				border: 1px solid #6c757d;
 			}
 
-			.publication th {
+			.publication th, .presentation th {
 				background: #f8f9fa;
 			}
 
-			/* 열 너비: 날짜 20%, 제목 40%, 주소 40% */
-			.publication th:nth-child(1) { width: 20%; }
-			.publication th:nth-child(2) { width: 40%; }
-			.publication th:nth-child(3) { width: 40%; }
+			/* 3열 표(Internal Meeting 등): 날짜 20%, 제목 70%, 링크 10% */
+			.publication th:nth-child(1), .presentation th:nth-child(1) { width: 20%; }
+			.publication th:nth-child(2), .presentation th:nth-child(2) { width: 70%; }
+			.publication th:nth-child(3), .presentation th:nth-child(3) { width: 10%; }
 
-			.publication td {
+			.publication td, .presentation td {
 				overflow-wrap: anywhere;
 			}
+
+			/* 섹션별 표: "## 제목" 바로 아래 표에만 적용 (id는 제목에서 자동 생성) */
+			/* Oral / Poster Presentation: 날짜 14%, 제목 49%, 학회 10%, 국가 10%, 주최 10%, 링크 7% */
+			.presentation #oral-presentation + table,
+			.presentation #poster-presentation + table { width: 100%; }
+			.presentation #oral-presentation + table th:nth-child(1),
+			.presentation #poster-presentation + table th:nth-child(1) { width: 14%; }
+			.presentation #oral-presentation + table th:nth-child(2),
+			.presentation #poster-presentation + table th:nth-child(2) { width: 49%; }
+			.presentation #oral-presentation + table th:nth-child(3),
+			.presentation #poster-presentation + table th:nth-child(3) { width: 10%; }
+			.presentation #oral-presentation + table th:nth-child(4),
+			.presentation #poster-presentation + table th:nth-child(4) { width: 10%; }
+			.presentation #oral-presentation + table th:nth-child(5),
+			.presentation #poster-presentation + table th:nth-child(5) { width: 10%; }
+			.presentation #oral-presentation + table th:nth-child(6),
+			.presentation #poster-presentation + table th:nth-child(6) { width: 7%; }
 
 			.toc-card {
 				margin-bottom: 1.5rem;

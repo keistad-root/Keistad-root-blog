@@ -7,3 +7,5 @@ disableKinds = ["taxonomy", "term"]
 	description = "Yongjun Choi's personal homepage built with Hugo"
 	math = true
 	ogImage = "/images/og-default.png"  # 링크 미리보기 기본 이미지 (static/ 아래 경로)
+[markup.goldmark.renderer]
+	unsafe = true  # markdown 안의 HTML 태그(<sup> 등) 허용

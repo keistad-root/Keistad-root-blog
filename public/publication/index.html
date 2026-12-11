@@ -3,8 +3,15 @@
 	<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<title>Publication &amp; Presentation | Blog for Yongjun Choi</title>
-		<meta name="description" content="Thesis, papers, and internal meeting records.">
+		<title>Publications | Blog for Yongjun Choi</title>
+		<meta name="description" content="Published papers and Thesis">
+		<meta property="og:type" content="article">
+		<meta property="og:site_name" content="Blog for Yongjun Choi">
+		<meta property="og:title" content="Publications">
+		<meta property="og:description" content="Published papers and Thesis">
+		<meta property="og:url" content="http://localhost:1313/publication/">
+		<meta property="og:image" content="http://localhost:1313/images/og-default.png">
+		<meta name="twitter:card" content="summary_large_image">
 		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
 		<style>
 			* {
@@ -208,7 +215,7 @@
 			}
 
 			 
-			.publication table {
+			.publication table, .presentation table {
 				width: 80%;
 				table-layout: fixed;
 				font-size: 0.9rem;
@@ -216,24 +223,41 @@
 				border-collapse: collapse;
 			}
 
-			.publication th,
-			.publication td {
+			.publication th, .presentation th,
+			.publication td, .presentation td {
 				padding: 0.4rem 0.6rem;
 				border: 1px solid #6c757d;
 			}
 
-			.publication th {
+			.publication th, .presentation th {
 				background: #f8f9fa;
 			}
 
 			 
-			.publication th:nth-child(1) { width: 20%; }
-			.publication th:nth-child(2) { width: 40%; }
-			.publication th:nth-child(3) { width: 40%; }
+			.publication th:nth-child(1), .presentation th:nth-child(1) { width: 20%; }
+			.publication th:nth-child(2), .presentation th:nth-child(2) { width: 70%; }
+			.publication th:nth-child(3), .presentation th:nth-child(3) { width: 10%; }
 
-			.publication td {
+			.publication td, .presentation td {
 				overflow-wrap: anywhere;
 			}
+
+			 
+			 
+			.presentation #oral-presentation + table,
+			.presentation #poster-presentation + table { width: 100%; }
+			.presentation #oral-presentation + table th:nth-child(1),
+			.presentation #poster-presentation + table th:nth-child(1) { width: 14%; }
+			.presentation #oral-presentation + table th:nth-child(2),
+			.presentation #poster-presentation + table th:nth-child(2) { width: 49%; }
+			.presentation #oral-presentation + table th:nth-child(3),
+			.presentation #poster-presentation + table th:nth-child(3) { width: 10%; }
+			.presentation #oral-presentation + table th:nth-child(4),
+			.presentation #poster-presentation + table th:nth-child(4) { width: 10%; }
+			.presentation #oral-presentation + table th:nth-child(5),
+			.presentation #poster-presentation + table th:nth-child(5) { width: 10%; }
+			.presentation #oral-presentation + table th:nth-child(6),
+			.presentation #poster-presentation + table th:nth-child(6) { width: 7%; }
 
 			.toc-card {
 				margin-bottom: 1.5rem;
@@ -362,6 +386,7 @@
 				<li class="nav-item"><a class="nav-link" href="/">HOME</a></li>
 				<li class="nav-item"><a class="nav-link" href="/hobby/">HOBBY</a></li>
 				<li class="nav-item"><a class="nav-link" href="/publication/">PUBLICATION</a></li>
+				<li class="nav-item"><a class="nav-link" href="/presentation/">PRESENTATION</a></li>
 			</ul>
 		</div>
 	</nav>
@@ -372,7 +397,7 @@
 				<div class="card profile-card">
 					<div class="card-body text-center">
 						<p class="card-text d-none d-sm-block">
-							<a href="/"><img class="profile-image rounded-circle" src="https://keistad-root.github.io/theme/img/photo.JPG" alt="Yongjun Choi"></a>
+							<a href="/"><img class="profile-image rounded-circle" src="/images/profile.jpg" alt="Yongjun Choi"></a>
 						</p>
 						<h4 class="card-title d-none d-sm-block">Yongjun Choi</h4>
 						<p class="card-text mb-1">
@@ -388,7 +413,7 @@
 			<div class="col-md-12 col-lg-8 col-xl-9 pb-4 content">
 				<div class="card mobile-profile d-lg-none">
 					<div class="card-body text-center">
-						<img class="profile-image rounded-circle" src="https://keistad-root.github.io/theme/img/photo.JPG" alt="Yongjun Choi">
+						<img class="profile-image rounded-circle" src="/images/profile.jpg" alt="Yongjun Choi">
 						<h4 class="card-title mb-2">Yongjun Choi</h4>
 						<p class="card-text mb-1"><a href="https://github.com/keistad-root">Github Keistad-root</a></p>
 						<p class="card-text mb-0"><a href="https://www.google.com/maps/place/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD&#43;%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C/@35.189234,128.8688547,11z/data=!3m1!4b1!4m6!3m5!1s0x3568eb6de823cd35:0x35d8cb74247108a7!8m2!3d35.2100142!4d129.0688702!16zL20vMGh2N2w?entry=ttu">Busan</a></p>
@@ -397,253 +422,38 @@
 
 				
 
-				<h1 class="page-title">Publication &amp; Presentation</h1>
+				<h1 class="page-title">Publications</h1>
 				<div class="content-body publication">
-					<h2 id="master-thesis">Master thesis</h2>
+					<h2 id="paper">Paper</h2>
+<h3 id="first-author">First Author</h3>
 <ul>
-<li>KOR: <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&amp;control_no=5ec9c785db4a4ad7ffe0bdc3ef48d419">아날로그 픽셀 센서(APTS, Analogue Pixel Test Structure)의 특성 측정 및 241Am을 이용한 ALICE 픽셀 검출기(ALPIDE, ALICE Pixel Detector)의 클러스터 크기 연구</a></li>
-<li>ENG: <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&amp;control_no=5ec9c785db4a4ad7ffe0bdc3ef48d419">Measurement of APTS(Analogue Pixel Test Structure) characteristics and study on cluster size of ALPIDE(ALICE Pixel Detector) using 241Am</a></li>
+<li><a href="https://www.npsm-kps.org/journal/view.html?uid=8046">Study on the cluster size in silicon monolithic active pixel sensors with low energy α-particles</a>
+<ul>
+<li>I Studied the cluster size onto ALPIDE by alpha particle emitted from <sup>241</sup>Am radio-active source.</li>
+<li>I found the limitation of the cluster size(~32) produced on ALPIDE.</li>
+<li>The limitation can be explained with doping density of epitaxial layer and delpetion region.</li>
 </ul>
-<h2 id="paper">Paper</h2>
-<ul>
-<li>
-<p><a href="">Sensor operating point calibration and monitoring of the ALICE Inner Tracking System during LHC Run 3</a></p>
 </li>
+</ul>
+<h3 id="co-author">Co-Author</h3>
+<ul>
 <li>
 <p><a href="https://www.sciencedirect.com/science/article/pii/S0168900224008222?via%3Dihub">Characterization of analogue Monolithic Active Pixel Sensor test structures implemented in a 65 nm CMOS imaging process</a></p>
 <ul>
-<li>부산대학교에 배분된 아날로그 픽셀 센서(APTS)의 특성을 측정함</li>
-<li>전세계 연구기관에서 측정한 APTS 데이터의 균일성을 확인함</li>
-<li>프록시미티 보드와 캐리어 보드 간의 균일성을 확인함</li>
+<li>I measured the characteristic of Analogue Pixel Sensor(APTS) sensor distributed to PNU.</li>
+<li>I checked the uniformity between APTS data measured by other institutions in the world.</li>
+<li>I also checked the uniformity according to the proximity board and carrier board.</li>
 </ul>
 </li>
 <li>
-<p><a href="https://www.npsm-kps.org/journal/view.html?uid=8046">Study on the cluster size in silicon monolithic active pixel sensors with low energy α-particles</a></p>
-<ul>
-<li>Am-241 방사선원을 이용하여 ALPIDE에 남긴 α 입자 클러스터 크기를 연구함</li>
-<li>ALPIDE에서 발생할 수 있는 클러스터 크기의 상한을 확인함</li>
-<li>에피텍시얼 층 도핑 농도와 공핍 영역으로 클러스터 크기 상한을 설명함</li>
-</ul>
+<p><a href="https://www.sciencedirect.com/science/article/pii/S016890022600080X">Sensor operating point calibration and monitoring of the ALICE Inner Tracking System during LHC Run 3</a></p>
 </li>
 </ul>
-<h2 id="internal-meeting">Internal Meeting</h2>
-<h3 id="cbm-pwg-hadron">CBM PWG Hadron</h3>
-<table>
-  <thead>
-      <tr>
-          <th style="text-align: center">Date</th>
-          <th style="text-align: center">Title</th>
-          <th style="text-align: center">Meeting address</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: center">10th Dec. 2026</td>
-          <td style="text-align: center">Kickoff presentation of PNU group</td>
-          <td style="text-align: center"><a href="https://indico.gsi.de/event/26644/">https://indico.gsi.de/event/26644/</a></td>
-      </tr>
-  </tbody>
-</table>
-<h3 id="alice3-itot-wp3">ALICE3 IT/OT WP3</h3>
-<table>
-  <thead>
-      <tr>
-          <th style="text-align: center">Date</th>
-          <th style="text-align: center">Title</th>
-          <th style="text-align: center">Meeting address</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: center">06th Nov. 2025</td>
-          <td style="text-align: center">Visual Inpsection in PNU</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1608656/">https://indico.cern.ch/event/1608656/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">02nd Oct. 2025</td>
-          <td style="text-align: center">Visual Inpsection - ALTAI</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1591805/">https://indico.cern.ch/event/1591805/</a></td>
-      </tr>
-  </tbody>
-</table>
-<h3 id="koalice-tracker-meeting">KoALICE Tracker Meeting</h3>
-<table>
-  <thead>
-      <tr>
-          <th style="text-align: center">Date</th>
-          <th style="text-align: center">Title</th>
-          <th style="text-align: center">Meeting address</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: center">09th Jul. 2025</td>
-          <td style="text-align: center">Measurement of APTS(Analogue Pixel Test Structure) characteristic</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1566642/">https://indico.cern.ch/event/1566642/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">09th Jul. 2025</td>
-          <td style="text-align: center">Study on cluster size of ALPIDE(ALICE Pixel Detector) using 241Am</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1566642/">https://indico.cern.ch/event/1566642/</a></td>
-      </tr>
-  </tbody>
-</table>
-<h3 id="its2-wp2">ITS2 WP2</h3>
-<table>
-  <thead>
-      <tr>
-          <th style="text-align: center">Date</th>
-          <th style="text-align: center">Title</th>
-          <th style="text-align: center">Meeting address</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: center">26th Nov. 2024</td>
-          <td style="text-align: center">Brief results on thresholds and pedestals</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1483026/">https://indico.cern.ch/event/1483026/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">19th Nov. 2024</td>
-          <td style="text-align: center">Light shielding effects on thresholds and pedestals</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1480408/">https://indico.cern.ch/event/1480408/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">12th Nov. 2024</td>
-          <td style="text-align: center">Threshold fluctuations for calibrating ALPIDE</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1476585/">https://indico.cern.ch/event/1476585/</a></td>
-      </tr>
-  </tbody>
-</table>
-<h3 id="its3-wp3-weekly">ITS3 WP3 weekly</h3>
-<table>
-  <thead>
-      <tr>
-          <th style="text-align: center">Date</th>
-          <th style="text-align: center">Title</th>
-          <th style="text-align: center">Meeting address</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: center">24th Oct. 2023</td>
-          <td style="text-align: center">Comparison AF15P_W22</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1339649/">https://indico.cern.ch/event/1339649/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">04th Jul. 2023</td>
-          <td style="text-align: center">APTS Comparison Test</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1303141/">https://indico.cern.ch/event/1303141/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">21st Feb. 2023</td>
-          <td style="text-align: center">APTS source test in Pusan</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1250071/">https://indico.cern.ch/event/1250071/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">13th Dec. 2022</td>
-          <td style="text-align: center">APTS Source test in PNU</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1230932/">https://indico.cern.ch/event/1230932/</a></td>
-      </tr>
-  </tbody>
-</table>
-<h3 id="apts-sf-weekly-meeting">APTS-SF weekly meeting</h3>
-<table>
-  <thead>
-      <tr>
-          <th style="text-align: center">Date</th>
-          <th style="text-align: center">Title</th>
-          <th style="text-align: center">Meeting address</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: center">20th Oct. 2023</td>
-          <td style="text-align: center">Result Overview</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1338685/">https://indico.cern.ch/event/1338685/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">13th Oct. 2023</td>
-          <td style="text-align: center">Malfunction report and Uniformity between proximtiy board</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1336202/">https://indico.cern.ch/event/1336202/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">06th Oct. 2023</td>
-          <td style="text-align: center">Comparison test</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1333956/">https://indico.cern.ch/event/1333956/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">15th Sep. 2023</td>
-          <td style="text-align: center">Comparison AF15P_W22</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1324854/">https://indico.cern.ch/event/1324854/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">01st Sep. 2023</td>
-          <td style="text-align: center">Gain Calibration of Pulse data</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1321037/">https://indico.cern.ch/event/1321037/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">18th Aug. 2023</td>
-          <td style="text-align: center">Comparison pulse data</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1316890/">https://indico.cern.ch/event/1316890/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">07th Jul. 2023</td>
-          <td style="text-align: center">Comparison AF15P_W22</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1304477/">https://indico.cern.ch/event/1304477/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">23rd Jun. 2023</td>
-          <td style="text-align: center">Uniformtiy test</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1299478/">https://indico.cern.ch/event/1299478/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">02nd Jun. 2023</td>
-          <td style="text-align: center">Compare Pulse data</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1292473/">https://indico.cern.ch/event/1292473/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">05th May 2023</td>
-          <td style="text-align: center">High seed signal problem and Uniformity test</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1283498/">https://indico.cern.ch/event/1283498/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">21st Apr. 2023</td>
-          <td style="text-align: center">Uniformity test</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1278979/">https://indico.cern.ch/event/1278979/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">14th Apr. 2023</td>
-          <td style="text-align: center">Uniformity test</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1269110/">https://indico.cern.ch/event/1269110/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">24th Mar. 2023</td>
-          <td style="text-align: center">Uniformity test</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1269110/">https://indico.cern.ch/event/1269110/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">17th Mar. 2023</td>
-          <td style="text-align: center">Comparison AF15P_W22</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1266969/">https://indico.cern.ch/event/1266969/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">17th Feb. 2023</td>
-          <td style="text-align: center">Comparision APTS</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1255909/">https://indico.cern.ch/event/1255909/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">10th Feb. 2023</td>
-          <td style="text-align: center">Comparision APTS</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1253309/">https://indico.cern.ch/event/1253309/</a></td>
-      </tr>
-      <tr>
-          <td style="text-align: center">03rd Feb. 2023</td>
-          <td style="text-align: center">APTS source test</td>
-          <td style="text-align: center"><a href="https://indico.cern.ch/event/1250561/">https://indico.cern.ch/event/1250561/</a></td>
-      </tr>
-  </tbody>
-</table>
+<h2 id="master-thesis">Master thesis</h2>
+<ul>
+<li>KOR: <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&amp;control_no=5ec9c785db4a4ad7ffe0bdc3ef48d419">아날로그 픽셀 센서(APTS, Analogue Pixel Test Structure)의 특성 측정 및 <sup>241</sup>Am을 이용한 ALICE 픽셀 검출기(ALPIDE, ALICE Pixel Detector)의 클러스터 크기 연구</a></li>
+<li>ENG: <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&amp;control_no=5ec9c785db4a4ad7ffe0bdc3ef48d419">Measurement of APTS(Analogue Pixel Test Structure) characteristics and study on cluster size of ALPIDE(ALICE Pixel Detector) using <sup>241</sup>Am</a></li>
+</ul>
 
 				</div>
 			</div>
