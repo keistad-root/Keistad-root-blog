@@ -16,7 +16,7 @@
 				<div class="card profile-card">
 					<div class="card-body text-center">
 						<p class="card-text d-none d-sm-block">
-							<a href="/"><img class="profile-image rounded-circle" src="{{ with .Site.Home.Params.profileImage }}{{ . }}{{ else }}https://keistad-root.github.io/theme/img/photo.JPG{{ end }}" alt="{{ with .Site.Home.Params.name }}{{ . }}{{ else }}Profile image{{ end }}"></a>
+							<a href="/"><img class="profile-image rounded-circle" src="{{ with .Site.Home.Params.profileImage }}{{ . }}{{ else }}/images/profile.jpg{{ end }}" alt="{{ with .Site.Home.Params.name }}{{ . }}{{ else }}Profile image{{ end }}"></a>
 						</p>
 						<h4 class="card-title d-none d-sm-block">{{ with .Site.Home.Params.name }}{{ . }}{{ else }}{{ .Site.Title }}{{ end }}</h4>
 						<p class="card-text mb-1">{{ with .Site.Home.Params.githubUrl }}<a href="{{ . }}">{{ with $.Site.Home.Params.githubLabel }}{{ . }}{{ else }}Github Keistad-root{{ end }}</a>{{ end }}</p>
@@ -28,7 +28,7 @@
 			<div class="col-md-12 col-lg-8 col-xl-9 pb-4 content">
 				<div class="card mobile-profile d-lg-none">
 					<div class="card-body text-center">
-						<img class="profile-image rounded-circle" src="{{ with .Site.Home.Params.profileImage }}{{ . }}{{ else }}https://keistad-root.github.io/theme/img/photo.JPG{{ end }}" alt="{{ with .Site.Home.Params.name }}{{ . }}{{ else }}Profile image{{ end }}">
+						<img class="profile-image rounded-circle" src="{{ with .Site.Home.Params.profileImage }}{{ . }}{{ else }}/images/profile.jpg{{ end }}" alt="{{ with .Site.Home.Params.name }}{{ . }}{{ else }}Profile image{{ end }}">
 						<h4 class="card-title mb-2">{{ with .Site.Home.Params.name }}{{ . }}{{ else }}{{ .Site.Title }}{{ end }}</h4>
 						<p class="card-text mb-1">{{ with .Site.Home.Params.githubUrl }}<a href="{{ . }}">{{ with $.Site.Home.Params.githubLabel }}{{ . }}{{ else }}Github Keistad-root{{ end }}</a>{{ end }}</p>
 						<p class="card-text mb-0">{{ with .Site.Home.Params.locationUrl }}<a href="{{ . }}">{{ with $.Site.Home.Params.locationLabel }}{{ . }}{{ else }}Busan{{ end }}</a>{{ end }}</p>
